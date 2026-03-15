@@ -184,7 +184,7 @@ Master of Science in Data Science
 University of Macau  
 
 - 📧 Email:1733768025@qq.com/ xlis25802@gmail.com / mc46608@um.edu.mo
-- 💼 LinkedIn: [linkedin.com/in/yourname](https://linkedin.com/in/li-xinlu-659b84329)
+- 💼 LinkedIn: [linkedin.com/in/li-xinlu-659b84329](https://linkedin.com/in/li-xinlu-659b84329)
 - 🐙 GitHub: [github.com/lyrics25802](https://github.com/lyrics25802)
 - 🌐 Portfolio: yourportfolio.com
 
